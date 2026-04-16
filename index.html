@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subash Hochimin | Software Engineer</title>
+    
+    <!-- Custom SVG Logo Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='100%25' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='25' fill='url(%23g)'/%3E%3Ctext x='50' y='73' font-family='system-ui, sans-serif' font-size='70' font-weight='900' fill='%23ffffff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+    <meta name="description" content="Portfolio of Subash Hochimin, Aspiring Software Engineer specializing in Web Development and AI.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Boxicons (for icons) -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animated Shapes -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <header class="glass-nav">
+        <div class="nav-container">
+            <a href="#home" class="logo">Subash<span>.</span></a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact" class="btn btn-nav">Contact</a>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class='bx bx-menu'></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero section hidden">
+            <div class="hero-content">
+                <p class="greeting">Hi, I am</p>
+                <h1 class="name">Subash <br> <span class="gradient-text">Hochimin</span></h1>
+                <h2 class="role">Aspiring Software Engineer</h2>
+                <p class="hero-desc">Passionate about building scalable web applications, experimenting with AI-driven solutions, and designing seamless user experiences.</p>
+                
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="Subash_Resume.pdf" download class="btn btn-secondary"><i class='bx bx-download' style="margin-right: 5px;"></i> Download CV</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+                
+                <div class="social-links">
+                    <a href="https://github.com/SUBASH-0908" target="_blank" rel="noopener noreferrer"><i class='bx bxl-github'></i></a>
+                    <a href="https://linkedin.com/in/subash-hochimin" target="_blank" rel="noopener noreferrer"><i class='bx bxl-linkedin'></i></a>
+                </div>
+            </div>
+            
+            <div class="hero-image-container hidden-delay-1">
+                <div class="avatar-wrapper">
+                    <div class="hero-image-backdrop"></div>
+                    <img src="images/profile.png" alt="Subash Hochimin" class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section hidden">
+            <div class="section-header">
+                <h2>About <span class="gradient-text">Me</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card hidden-up">
+                    <div class="icon-wrapper"><i class='bx bx-target-lock card-icon'></i></div>
+                    <h3>Career Objective</h3>
+                    <p>Aspiring Software Engineer with a strong foundation in Data Structures, Web Development, and AI-based applications. Seeking an internship opportunity to apply problem-solving skills and build scalable, real-world solutions.</p>
+                </div>
+                
+                <div class="about-card hidden-up delay-1">
+                    <div class="icon-wrapper"><i class='bx bxs-graduation card-icon'></i></div>
+                    <h3>Education</h3>
+                    <div class="edu-item">
+                        <h4>B.Tech in Information Technology</h4>
+                        <p class="institution">Muthayammal Engineering College, Rasipuram</p>
+                        <span class="year">2023 – Present &bull; CGPA: 8.0</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section hidden">
+            <div class="section-header">
+                <h2>Technical <span class="gradient-text">Skills</span></h2>
+            </div>
+            
+            <div class="skills-container">
+                <div class="skill-category hidden-up">
+                    <div class="icon-wrapper"><i class='bx bx-code-alt cat-icon'></i></div>
+                    <h3>Programming</h3>
+                    <div class="tags">
+                        <span class="tag">C</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Data Structures</span>
+                        <span class="tag">Algorithms</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category hidden-up delay-1">
+                    <div class="icon-wrapper"><i class='bx bx-layout cat-icon'></i></div>
+                    <h3>Web Development</h3>
+                    <div class="tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">React</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category hidden-up delay-2">
+                    <div class="icon-wrapper"><i class='bx bx-server cat-icon'></i></div>
+                    <h3>Backend & Tools</h3>
+                    <div class="tags">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Express.js</span>
+                        <span class="tag">GitHub</span>
+                        <span class="tag">Linux</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section hidden">
+            <div class="section-header">
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card hidden-up">
+                    <div class="project-header">
+                        <i class='bx bx-bot project-icon'></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Jarvis AI Chatbot</h3>
+                        <p>Web & APK chatbot using React and Groq API. Features real-time responsive chat functionality powered by advanced AI.</p>
+                        <div class="project-tags">
+                            <span class="sm-tag">React</span>
+                            <span class="sm-tag">API</span>
+                            <span class="sm-tag">Web/APK</span>
+                        </div>
+                        <a href="https://jarvis-ai-jade.vercel.app/" target="_blank" class="project-link"><i class='bx bx-link-external'></i> Live Demo</a>
+                    </div>
+                </div>
+
+                <div class="project-card hidden-up delay-1">
+                    <div class="project-header">
+                        <i class='bx bx-leaf project-icon'></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI Farmer Assistant</h3>
+                        <p>Plant disease detection platform offering AI-driven farming diagnostics. Designed with accessibility for rural users.</p>
+                        <div class="project-tags">
+                            <span class="sm-tag">Web App</span>
+                            <span class="sm-tag">AI Detection</span>
+                        </div>
+                        <a href="https://leaf-disease-ai-production.up.railway.app/" target="_blank" class="project-link"><i class='bx bx-link-external'></i> Live Demo</a>
+                    </div>
+                </div>
+
+                <div class="project-card hidden-up">
+                    <div class="project-header">
+                        <i class='bx bx-trophy project-icon'></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Tournament Register System</h3>
+                        <p>Responsive frontend integrated with Google Sheets API to automate real-time participant registration and tracking.</p>
+                        <div class="project-tags">
+                            <span class="sm-tag">JavaScript</span>
+                            <span class="sm-tag">Google Sheets API</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card hidden-up delay-1">
+                    <div class="project-header">
+                        <i class='bx bx-shield-quarter project-icon'></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Smart Bag & Tracker</h3>
+                        <p>IoT-based security system using Arduino and sensors for object detection, theft prevention, and real-time alerts.</p>
+                        <div class="project-tags">
+                            <span class="sm-tag">IoT</span>
+                            <span class="sm-tag">Arduino</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section hidden">
+            <div class="section-header">
+                <h2>Journey & <span class="gradient-text">Experience</span></h2>
+            </div>
+            
+            <div class="exp-cert-grid">
+                <div class="timeline-container hidden-right">
+                    <h3><i class='bx bx-briefcase'></i> Internships</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Backend Web Dev (MERN)</h4>
+                                <p class="company">Ensemble Nexgen &bull; <span>June 2025</span></p>
+                                <p class="desc">Learned fundamentals of Node.js and Express.js. Built REST APIs, handled CRUD operations, and mastered backend flow.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="certifications hidden-left">
+                    <h3><i class='bx bx-award'></i> Certifications</h3>
+                    <ul class="cert-list">
+                        <li><i class='bx bx-check-circle'></i> Learnathon 2024 – ICT Academy</li>
+                        <li><i class='bx bx-check-circle'></i> Generative AI with Microsoft Copilot</li>
+                        <li><i class='bx bx-check-circle'></i> Full Stack Development – NoviTech</li>
+                        <li><i class='bx bx-check-circle'></i> Creative Coding – Ozmenta’25</li>
+                        <li><i class='bx bx-check-circle'></i> Flutter App Dev – DHRUVA’24 Fest</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section hidden">
+            <div class="cta-banner">
+                <h2>Ready to <span class="gradient-text">collaborate?</span></h2>
+                <p>I am actively seeking internship opportunities where I can contribute and grow. Feel free to reach out!</p>
+                <div class="contact-methods">
+                    <a href="mailto:subashhochimin@gmail.com" class="contact-link">
+                        <i class='bx bx-envelope'></i> subashhochimin@gmail.com
+                    </a>
+                    <a href="tel:+917904434191" class="contact-link">
+                        <i class='bx bx-phone'></i> +91 7904434191
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="logo-area">
+                <a href="#home" class="logo">Subash<span>.</span></a>
+                <p>Aspiring Software Engineer</p>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/SUBASH-0908" target="_blank"><i class='bx bxl-github'></i></a>
+                <a href="https://linkedin.com/in/subash-hochimin" target="_blank"><i class='bx bxl-linkedin'></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Subash Hochimin. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
